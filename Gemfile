@@ -67,7 +67,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "strong_migrations", "~> 2.8"
+gem "strong_migrations", "~> 3.0"
 
 gem "bullet", "~> 8.3", group: :development
 gem "rack-mini-profiler", "~> 5.0", group: :development
